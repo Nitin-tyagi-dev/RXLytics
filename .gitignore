@@ -29,3 +29,17 @@ reports/eda/_scratch/
 # System files
 .DS_Store
 Thumbs.db
+
+# Dashboard testing environment
+.dashboard-qa/
+
+# Browser testing dependencies and outputs
+node_modules/
+playwright-report/
+test-results/
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
