@@ -1,0 +1,31 @@
+# Raw and processed datasets
+/data/raw/
+/data/processed/
+*.parquet
+
+# Database files
+*.db
+*.duckdb
+*.wal
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Temporary files
+*.tmp
+reports/eda/_scratch/
+
+# Secrets
+.env
+.streamlit/secrets.toml
+
+# System files
+.DS_Store
+Thumbs.db

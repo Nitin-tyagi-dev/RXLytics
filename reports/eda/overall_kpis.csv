@@ -1,0 +1,10 @@
+metric,value,unit
+published_records,26794878,count
+unique_npis,1104162,count
+distinct_name_pairs,3144,count
+claims,1393568104,claims
+fills,2571011753.2,fills
+days_supplied,72353654237,days
+expenditure,212689454816.12,USD
+cost_per_claim,152.62221789206507,USD
+cost_per_fill,82.7259753096799,USD

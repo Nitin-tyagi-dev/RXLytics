@@ -1,0 +1,954 @@
+{
+  "duckdb_version": "2.0.1",
+  "raw_rows": 26794878,
+  "raw_schema": [
+    {
+      "column_name": "Prscrbr_NPI",
+      "column_type": "VARCHAR",
+      "null": "YES",
+      "key": null,
+      "default": null,
+      "extra": null
+    },
+    {
+      "column_name": "Prscrbr_Last_Org_Name",
+      "column_type": "VARCHAR",
+      "null": "YES",
+      "key": null,
+      "default": null,
+      "extra": null
+    },
+    {
+      "column_name": "Prscrbr_First_Name",
+      "column_type": "VARCHAR",
+      "null": "YES",
+      "key": null,
+      "default": null,
+      "extra": null
+    },
+    {
+      "column_name": "Prscrbr_City",
+      "column_type": "VARCHAR",
+      "null": "YES",
+      "key": null,
+      "default": null,
+      "extra": null
+    },
+    {
+      "column_name": "Prscrbr_State_Abrvtn",
+      "column_type": "VARCHAR",
+      "null": "YES",
+      "key": null,
+      "default": null,
+      "extra": null
+    },
+    {
+      "column_name": "Prscrbr_State_FIPS",
+      "column_type": "VARCHAR",
+      "null": "YES",
+      "key": null,
+      "default": null,
+      "extra": null
+    },
+    {
+      "column_name": "Prscrbr_Type",
+      "column_type": "VARCHAR",
+      "null": "YES",
+      "key": null,
+      "default": null,
+      "extra": null
+    },
+    {
+      "column_name": "Prscrbr_Type_Src",
+      "column_type": "VARCHAR",
+      "null": "YES",
+      "key": null,
+      "default": null,
+      "extra": null
+    },
+    {
+      "column_name": "Brnd_Name",
+      "column_type": "VARCHAR",
+      "null": "YES",
+      "key": null,
+      "default": null,
+      "extra": null
+    },
+    {
+      "column_name": "Gnrc_Name",
+      "column_type": "VARCHAR",
+      "null": "YES",
+      "key": null,
+      "default": null,
+      "extra": null
+    },
+    {
+      "column_name": "Tot_Clms",
+      "column_type": "VARCHAR",
+      "null": "YES",
+      "key": null,
+      "default": null,
+      "extra": null
+    },
+    {
+      "column_name": "Tot_30day_Fills",
+      "column_type": "VARCHAR",
+      "null": "YES",
+      "key": null,
+      "default": null,
+      "extra": null
+    },
+    {
+      "column_name": "Tot_Day_Suply",
+      "column_type": "VARCHAR",
+      "null": "YES",
+      "key": null,
+      "default": null,
+      "extra": null
+    },
+    {
+      "column_name": "Tot_Drug_Cst",
+      "column_type": "VARCHAR",
+      "null": "YES",
+      "key": null,
+      "default": null,
+      "extra": null
+    },
+    {
+      "column_name": "Tot_Benes",
+      "column_type": "VARCHAR",
+      "null": "YES",
+      "key": null,
+      "default": null,
+      "extra": null
+    },
+    {
+      "column_name": "GE65_Sprsn_Flag",
+      "column_type": "VARCHAR",
+      "null": "YES",
+      "key": null,
+      "default": null,
+      "extra": null
+    },
+    {
+      "column_name": "GE65_Tot_Clms",
+      "column_type": "VARCHAR",
+      "null": "YES",
+      "key": null,
+      "default": null,
+      "extra": null
+    },
+    {
+      "column_name": "GE65_Tot_30day_Fills",
+      "column_type": "VARCHAR",
+      "null": "YES",
+      "key": null,
+      "default": null,
+      "extra": null
+    },
+    {
+      "column_name": "GE65_Tot_Drug_Cst",
+      "column_type": "VARCHAR",
+      "null": "YES",
+      "key": null,
+      "default": null,
+      "extra": null
+    },
+    {
+      "column_name": "GE65_Tot_Day_Suply",
+      "column_type": "VARCHAR",
+      "null": "YES",
+      "key": null,
+      "default": null,
+      "extra": null
+    },
+    {
+      "column_name": "GE65_Bene_Sprsn_Flag",
+      "column_type": "VARCHAR",
+      "null": "YES",
+      "key": null,
+      "default": null,
+      "extra": null
+    },
+    {
+      "column_name": "GE65_Tot_Benes",
+      "column_type": "VARCHAR",
+      "null": "YES",
+      "key": null,
+      "default": null,
+      "extra": null
+    }
+  ],
+  "clean_schema": [
+    {
+      "column_name": "Prscrbr_NPI",
+      "column_type": "VARCHAR",
+      "null": "YES",
+      "key": null,
+      "default": null,
+      "extra": null
+    },
+    {
+      "column_name": "Prscrbr_Last_Org_Name",
+      "column_type": "VARCHAR",
+      "null": "YES",
+      "key": null,
+      "default": null,
+      "extra": null
+    },
+    {
+      "column_name": "Prscrbr_First_Name",
+      "column_type": "VARCHAR",
+      "null": "YES",
+      "key": null,
+      "default": null,
+      "extra": null
+    },
+    {
+      "column_name": "Prscrbr_City",
+      "column_type": "VARCHAR",
+      "null": "YES",
+      "key": null,
+      "default": null,
+      "extra": null
+    },
+    {
+      "column_name": "Prscrbr_State_Abrvtn",
+      "column_type": "VARCHAR",
+      "null": "YES",
+      "key": null,
+      "default": null,
+      "extra": null
+    },
+    {
+      "column_name": "Prscrbr_State_FIPS",
+      "column_type": "VARCHAR",
+      "null": "YES",
+      "key": null,
+      "default": null,
+      "extra": null
+    },
+    {
+      "column_name": "Prscrbr_Type",
+      "column_type": "VARCHAR",
+      "null": "YES",
+      "key": null,
+      "default": null,
+      "extra": null
+    },
+    {
+      "column_name": "Prscrbr_Type_Src",
+      "column_type": "VARCHAR",
+      "null": "YES",
+      "key": null,
+      "default": null,
+      "extra": null
+    },
+    {
+      "column_name": "Brnd_Name",
+      "column_type": "VARCHAR",
+      "null": "YES",
+      "key": null,
+      "default": null,
+      "extra": null
+    },
+    {
+      "column_name": "Gnrc_Name",
+      "column_type": "VARCHAR",
+      "null": "YES",
+      "key": null,
+      "default": null,
+      "extra": null
+    },
+    {
+      "column_name": "GE65_Sprsn_Flag",
+      "column_type": "VARCHAR",
+      "null": "YES",
+      "key": null,
+      "default": null,
+      "extra": null
+    },
+    {
+      "column_name": "GE65_Bene_Sprsn_Flag",
+      "column_type": "VARCHAR",
+      "null": "YES",
+      "key": null,
+      "default": null,
+      "extra": null
+    },
+    {
+      "column_name": "Tot_Clms",
+      "column_type": "BIGINT",
+      "null": "YES",
+      "key": null,
+      "default": null,
+      "extra": null
+    },
+    {
+      "column_name": "Tot_Day_Suply",
+      "column_type": "BIGINT",
+      "null": "YES",
+      "key": null,
+      "default": null,
+      "extra": null
+    },
+    {
+      "column_name": "Tot_Benes",
+      "column_type": "BIGINT",
+      "null": "YES",
+      "key": null,
+      "default": null,
+      "extra": null
+    },
+    {
+      "column_name": "GE65_Tot_Clms",
+      "column_type": "BIGINT",
+      "null": "YES",
+      "key": null,
+      "default": null,
+      "extra": null
+    },
+    {
+      "column_name": "GE65_Tot_Day_Suply",
+      "column_type": "BIGINT",
+      "null": "YES",
+      "key": null,
+      "default": null,
+      "extra": null
+    },
+    {
+      "column_name": "GE65_Tot_Benes",
+      "column_type": "BIGINT",
+      "null": "YES",
+      "key": null,
+      "default": null,
+      "extra": null
+    },
+    {
+      "column_name": "Tot_30day_Fills",
+      "column_type": "DOUBLE",
+      "null": "YES",
+      "key": null,
+      "default": null,
+      "extra": null
+    },
+    {
+      "column_name": "Tot_Drug_Cst",
+      "column_type": "DOUBLE",
+      "null": "YES",
+      "key": null,
+      "default": null,
+      "extra": null
+    },
+    {
+      "column_name": "GE65_Tot_30day_Fills",
+      "column_type": "DOUBLE",
+      "null": "YES",
+      "key": null,
+      "default": null,
+      "extra": null
+    },
+    {
+      "column_name": "GE65_Tot_Drug_Cst",
+      "column_type": "DOUBLE",
+      "null": "YES",
+      "key": null,
+      "default": null,
+      "extra": null
+    },
+    {
+      "column_name": "Tot_Benes_Status",
+      "column_type": "VARCHAR",
+      "null": "YES",
+      "key": null,
+      "default": null,
+      "extra": null
+    },
+    {
+      "column_name": "GE65_Tot_Clms_Status",
+      "column_type": "VARCHAR",
+      "null": "YES",
+      "key": null,
+      "default": null,
+      "extra": null
+    },
+    {
+      "column_name": "GE65_Tot_30day_Fills_Status",
+      "column_type": "VARCHAR",
+      "null": "YES",
+      "key": null,
+      "default": null,
+      "extra": null
+    },
+    {
+      "column_name": "GE65_Tot_Drug_Cst_Status",
+      "column_type": "VARCHAR",
+      "null": "YES",
+      "key": null,
+      "default": null,
+      "extra": null
+    },
+    {
+      "column_name": "GE65_Tot_Day_Suply_Status",
+      "column_type": "VARCHAR",
+      "null": "YES",
+      "key": null,
+      "default": null,
+      "extra": null
+    },
+    {
+      "column_name": "GE65_Tot_Benes_Status",
+      "column_type": "VARCHAR",
+      "null": "YES",
+      "key": null,
+      "default": null,
+      "extra": null
+    }
+  ],
+  "schema_matches": true,
+  "raw_normalized_signature": {
+    "rows": 26794878,
+    "hash_sum": 247122853921589138595595442,
+    "hash_xor": 1687346726873038348
+  },
+  "clean_signature": {
+    "rows": 26794878,
+    "hash_sum": 247122853921589138595595442,
+    "hash_xor": 1687346726873038348
+  },
+  "signatures_match": true,
+  "identifiers": {
+    "npis": 1104162,
+    "brands": 3027,
+    "missing_npi": 0,
+    "missing_fips": 1,
+    "missing_type": 2,
+    "malformed_npi": 0,
+    "non_two_digit_fips": 3036,
+    "leading_zero_fips": 4439890
+  },
+  "numeric_source": {
+    "Tot_Clms": {
+      "null_source": 0,
+      "literal_marker": 0,
+      "literal_marker_min_example": null,
+      "literal_marker_max_example": null,
+      "invalid_format": 0,
+      "invalid_format_min_example": null,
+      "invalid_format_max_example": null,
+      "decimal_or_exponent_in_integer": 0,
+      "decimal_or_exponent_in_integer_min_example": null,
+      "decimal_or_exponent_in_integer_max_example": null,
+      "overflow_or_nonfinite": 0,
+      "overflow_or_nonfinite_min_example": null,
+      "overflow_or_nonfinite_max_example": null,
+      "negative": 0,
+      "negative_min_example": null,
+      "negative_max_example": null
+    },
+    "Tot_Day_Suply": {
+      "null_source": 0,
+      "literal_marker": 0,
+      "literal_marker_min_example": null,
+      "literal_marker_max_example": null,
+      "invalid_format": 0,
+      "invalid_format_min_example": null,
+      "invalid_format_max_example": null,
+      "decimal_or_exponent_in_integer": 0,
+      "decimal_or_exponent_in_integer_min_example": null,
+      "decimal_or_exponent_in_integer_max_example": null,
+      "overflow_or_nonfinite": 0,
+      "overflow_or_nonfinite_min_example": null,
+      "overflow_or_nonfinite_max_example": null,
+      "negative": 0,
+      "negative_min_example": null,
+      "negative_max_example": null
+    },
+    "Tot_Benes": {
+      "null_source": 14757509,
+      "literal_marker": 0,
+      "literal_marker_min_example": null,
+      "literal_marker_max_example": null,
+      "invalid_format": 0,
+      "invalid_format_min_example": null,
+      "invalid_format_max_example": null,
+      "decimal_or_exponent_in_integer": 0,
+      "decimal_or_exponent_in_integer_min_example": null,
+      "decimal_or_exponent_in_integer_max_example": null,
+      "overflow_or_nonfinite": 0,
+      "overflow_or_nonfinite_min_example": null,
+      "overflow_or_nonfinite_max_example": null,
+      "negative": 0,
+      "negative_min_example": null,
+      "negative_max_example": null
+    },
+    "GE65_Tot_Clms": {
+      "null_source": 12070819,
+      "literal_marker": 0,
+      "literal_marker_min_example": null,
+      "literal_marker_max_example": null,
+      "invalid_format": 0,
+      "invalid_format_min_example": null,
+      "invalid_format_max_example": null,
+      "decimal_or_exponent_in_integer": 0,
+      "decimal_or_exponent_in_integer_min_example": null,
+      "decimal_or_exponent_in_integer_max_example": null,
+      "overflow_or_nonfinite": 0,
+      "overflow_or_nonfinite_min_example": null,
+      "overflow_or_nonfinite_max_example": null,
+      "negative": 0,
+      "negative_min_example": null,
+      "negative_max_example": null
+    },
+    "GE65_Tot_Day_Suply": {
+      "null_source": 12070819,
+      "literal_marker": 0,
+      "literal_marker_min_example": null,
+      "literal_marker_max_example": null,
+      "invalid_format": 0,
+      "invalid_format_min_example": null,
+      "invalid_format_max_example": null,
+      "decimal_or_exponent_in_integer": 0,
+      "decimal_or_exponent_in_integer_min_example": null,
+      "decimal_or_exponent_in_integer_max_example": null,
+      "overflow_or_nonfinite": 0,
+      "overflow_or_nonfinite_min_example": null,
+      "overflow_or_nonfinite_max_example": null,
+      "negative": 0,
+      "negative_min_example": null,
+      "negative_max_example": null
+    },
+    "GE65_Tot_Benes": {
+      "null_source": 23700772,
+      "literal_marker": 0,
+      "literal_marker_min_example": null,
+      "literal_marker_max_example": null,
+      "invalid_format": 0,
+      "invalid_format_min_example": null,
+      "invalid_format_max_example": null,
+      "decimal_or_exponent_in_integer": 0,
+      "decimal_or_exponent_in_integer_min_example": null,
+      "decimal_or_exponent_in_integer_max_example": null,
+      "overflow_or_nonfinite": 0,
+      "overflow_or_nonfinite_min_example": null,
+      "overflow_or_nonfinite_max_example": null,
+      "negative": 0,
+      "negative_min_example": null,
+      "negative_max_example": null
+    },
+    "Tot_30day_Fills": {
+      "null_source": 0,
+      "literal_marker": 0,
+      "literal_marker_min_example": null,
+      "literal_marker_max_example": null,
+      "invalid_format": 0,
+      "invalid_format_min_example": null,
+      "invalid_format_max_example": null,
+      "decimal_or_exponent_in_integer": 0,
+      "decimal_or_exponent_in_integer_min_example": null,
+      "decimal_or_exponent_in_integer_max_example": null,
+      "overflow_or_nonfinite": 0,
+      "overflow_or_nonfinite_min_example": null,
+      "overflow_or_nonfinite_max_example": null,
+      "negative": 0,
+      "negative_min_example": null,
+      "negative_max_example": null
+    },
+    "Tot_Drug_Cst": {
+      "null_source": 0,
+      "literal_marker": 0,
+      "literal_marker_min_example": null,
+      "literal_marker_max_example": null,
+      "invalid_format": 0,
+      "invalid_format_min_example": null,
+      "invalid_format_max_example": null,
+      "decimal_or_exponent_in_integer": 0,
+      "decimal_or_exponent_in_integer_min_example": null,
+      "decimal_or_exponent_in_integer_max_example": null,
+      "overflow_or_nonfinite": 0,
+      "overflow_or_nonfinite_min_example": null,
+      "overflow_or_nonfinite_max_example": null,
+      "negative": 0,
+      "negative_min_example": null,
+      "negative_max_example": null
+    },
+    "GE65_Tot_30day_Fills": {
+      "null_source": 12070819,
+      "literal_marker": 0,
+      "literal_marker_min_example": null,
+      "literal_marker_max_example": null,
+      "invalid_format": 0,
+      "invalid_format_min_example": null,
+      "invalid_format_max_example": null,
+      "decimal_or_exponent_in_integer": 0,
+      "decimal_or_exponent_in_integer_min_example": null,
+      "decimal_or_exponent_in_integer_max_example": null,
+      "overflow_or_nonfinite": 0,
+      "overflow_or_nonfinite_min_example": null,
+      "overflow_or_nonfinite_max_example": null,
+      "negative": 0,
+      "negative_min_example": null,
+      "negative_max_example": null
+    },
+    "GE65_Tot_Drug_Cst": {
+      "null_source": 12070819,
+      "literal_marker": 0,
+      "literal_marker_min_example": null,
+      "literal_marker_max_example": null,
+      "invalid_format": 0,
+      "invalid_format_min_example": null,
+      "invalid_format_max_example": null,
+      "decimal_or_exponent_in_integer": 0,
+      "decimal_or_exponent_in_integer_min_example": null,
+      "decimal_or_exponent_in_integer_max_example": null,
+      "overflow_or_nonfinite": 0,
+      "overflow_or_nonfinite_min_example": null,
+      "overflow_or_nonfinite_max_example": null,
+      "negative": 0,
+      "negative_min_example": null,
+      "negative_max_example": null
+    }
+  },
+  "numeric_ranges": {
+    "Tot_Clms": {
+      "minimum": 11,
+      "maximum": 285496,
+      "p99": 414,
+      "negative": 0,
+      "zero": 0,
+      "nonfinite": 0
+    },
+    "Tot_Day_Suply": {
+      "minimum": 8,
+      "maximum": 1092131,
+      "p99": 26125,
+      "negative": 0,
+      "zero": 0,
+      "nonfinite": 0
+    },
+    "Tot_Benes": {
+      "minimum": 11,
+      "maximum": 258456,
+      "p99": 172,
+      "negative": 0,
+      "zero": 0,
+      "nonfinite": 0
+    },
+    "GE65_Tot_Clms": {
+      "minimum": 0,
+      "maximum": 269729,
+      "p99": 453,
+      "negative": 0,
+      "zero": 786880,
+      "nonfinite": 0
+    },
+    "GE65_Tot_Day_Suply": {
+      "minimum": 0,
+      "maximum": 1076861,
+      "p99": 29036,
+      "negative": 0,
+      "zero": 786880,
+      "nonfinite": 0
+    },
+    "GE65_Tot_Benes": {
+      "minimum": 0,
+      "maximum": 254442,
+      "p99": 215,
+      "negative": 0,
+      "zero": 7825,
+      "nonfinite": 0
+    },
+    "Tot_30day_Fills": {
+      "minimum": 11.0,
+      "maximum": 285620.3,
+      "p99": 884.9826538036509,
+      "negative": 0,
+      "zero": 0,
+      "nonfinite": 0
+    },
+    "Tot_Drug_Cst": {
+      "minimum": 0.0,
+      "maximum": 81776016.73,
+      "p99": 141542.52523514855,
+      "negative": 0,
+      "zero": 2523,
+      "nonfinite": 0
+    },
+    "GE65_Tot_30day_Fills": {
+      "minimum": 0.0,
+      "maximum": 269842.3,
+      "p99": 979.5296850701786,
+      "negative": 0,
+      "zero": 786880,
+      "nonfinite": 0
+    },
+    "GE65_Tot_Drug_Cst": {
+      "minimum": 0.0,
+      "maximum": 80498968.76,
+      "p99": 146118.25864986368,
+      "negative": 0,
+      "zero": 788544,
+      "nonfinite": 0
+    }
+  },
+  "availability": {
+    "Tot_Clms": [
+      {
+        "flag": null,
+        "status": null,
+        "reported": 26794878,
+        "nulls": 0
+      }
+    ],
+    "Tot_Day_Suply": [
+      {
+        "flag": null,
+        "status": null,
+        "reported": 26794878,
+        "nulls": 0
+      }
+    ],
+    "Tot_Benes": [
+      {
+        "flag": null,
+        "status": "missing_or_suppressed_unknown",
+        "reported": 0,
+        "nulls": 14757509
+      },
+      {
+        "flag": null,
+        "status": "reported",
+        "reported": 12037369,
+        "nulls": 0
+      }
+    ],
+    "GE65_Tot_Clms": [
+      {
+        "flag": null,
+        "status": "reported",
+        "reported": 14724059,
+        "nulls": 0
+      },
+      {
+        "flag": "#",
+        "status": "suppression_flag_present",
+        "reported": 0,
+        "nulls": 8893902
+      },
+      {
+        "flag": "*",
+        "status": "suppression_flag_present",
+        "reported": 0,
+        "nulls": 3176917
+      }
+    ],
+    "GE65_Tot_Day_Suply": [
+      {
+        "flag": null,
+        "status": "reported",
+        "reported": 14724059,
+        "nulls": 0
+      },
+      {
+        "flag": "#",
+        "status": "suppression_flag_present",
+        "reported": 0,
+        "nulls": 8893902
+      },
+      {
+        "flag": "*",
+        "status": "suppression_flag_present",
+        "reported": 0,
+        "nulls": 3176917
+      }
+    ],
+    "GE65_Tot_Benes": [
+      {
+        "flag": null,
+        "status": "reported",
+        "reported": 3094106,
+        "nulls": 0
+      },
+      {
+        "flag": "#",
+        "status": "suppression_flag_present",
+        "reported": 0,
+        "nulls": 7856121
+      },
+      {
+        "flag": "*",
+        "status": "suppression_flag_present",
+        "reported": 0,
+        "nulls": 15844651
+      }
+    ],
+    "Tot_30day_Fills": [
+      {
+        "flag": null,
+        "status": null,
+        "reported": 26794878,
+        "nulls": 0
+      }
+    ],
+    "Tot_Drug_Cst": [
+      {
+        "flag": null,
+        "status": null,
+        "reported": 26794878,
+        "nulls": 0
+      }
+    ],
+    "GE65_Tot_30day_Fills": [
+      {
+        "flag": null,
+        "status": "reported",
+        "reported": 14724059,
+        "nulls": 0
+      },
+      {
+        "flag": "#",
+        "status": "suppression_flag_present",
+        "reported": 0,
+        "nulls": 8893902
+      },
+      {
+        "flag": "*",
+        "status": "suppression_flag_present",
+        "reported": 0,
+        "nulls": 3176917
+      }
+    ],
+    "GE65_Tot_Drug_Cst": [
+      {
+        "flag": null,
+        "status": "reported",
+        "reported": 14724059,
+        "nulls": 0
+      },
+      {
+        "flag": "#",
+        "status": "suppression_flag_present",
+        "reported": 0,
+        "nulls": 8893902
+      },
+      {
+        "flag": "*",
+        "status": "suppression_flag_present",
+        "reported": 0,
+        "nulls": 3176917
+      }
+    ]
+  },
+  "status_mismatches": {
+    "Tot_Benes": 0,
+    "GE65_Tot_Clms": 0,
+    "GE65_Tot_Day_Suply": 0,
+    "GE65_Tot_Benes": 0,
+    "GE65_Tot_30day_Fills": 0,
+    "GE65_Tot_Drug_Cst": 0
+  },
+  "age65_relationships": {
+    "GE65_Tot_Clms": {
+      "comparable": 14724059,
+      "exceeds_total": 0,
+      "max_excess": null
+    },
+    "GE65_Tot_Day_Suply": {
+      "comparable": 14724059,
+      "exceeds_total": 0,
+      "max_excess": null
+    },
+    "GE65_Tot_Benes": {
+      "comparable": 3094106,
+      "exceeds_total": 0,
+      "max_excess": null
+    },
+    "GE65_Tot_30day_Fills": {
+      "comparable": 14724059,
+      "exceeds_total": 0,
+      "max_excess": null
+    },
+    "GE65_Tot_Drug_Cst": {
+      "comparable": 14724059,
+      "exceeds_total": 0,
+      "max_excess": null
+    }
+  },
+  "duplicates": {
+    "raw_exact": {
+      "repeated_groups": 0,
+      "rows_in_repeated_groups": 0,
+      "extra_rows": 0
+    },
+    "raw_normalized_triplet": {
+      "groups": 26794878,
+      "repeated_groups": 0,
+      "rows_in_repeated_groups": 0,
+      "extra_rows": 0,
+      "largest_group": 1
+    },
+    "clean_triplet": {
+      "groups": 26794878,
+      "repeated_groups": 0,
+      "rows_in_repeated_groups": 0,
+      "extra_rows": 0,
+      "largest_group": 1
+    },
+    "clean_brand_pair": {
+      "groups": 26740932,
+      "repeated_groups": 47158,
+      "rows_in_repeated_groups": 101104,
+      "extra_rows": 53946,
+      "largest_group": 4
+    },
+    "brand_pair_examples": [
+      {
+        "Prscrbr_NPI": "1184798589",
+        "Brnd_Name": "Sure Comfort",
+        "rows": 4,
+        "generics": 4,
+        "first_generic": "Pen Needle, Diabetic",
+        "last_generic": "Syringe-Needle,insulin,0.5 Ml"
+      },
+      {
+        "Prscrbr_NPI": "1205863388",
+        "Brnd_Name": "Sure Comfort",
+        "rows": 4,
+        "generics": 4,
+        "first_generic": "Pen Needle, Diabetic",
+        "last_generic": "Syringe-Needle,insulin,0.5 Ml"
+      },
+      {
+        "Prscrbr_NPI": "1215483649",
+        "Brnd_Name": "Insulin Syringe",
+        "rows": 4,
+        "generics": 4,
+        "first_generic": "Syrge-Ndl,ins 0.3 Ml Half Mark",
+        "last_generic": "Syringe-Needle,insulin,0.5 Ml"
+      },
+      {
+        "Prscrbr_NPI": "1235235466",
+        "Brnd_Name": "Insulin Syringe",
+        "rows": 4,
+        "generics": 4,
+        "first_generic": "Syring-Needl,disp,insul,0.3 Ml",
+        "last_generic": "Syringe-Needle,insulin,0.5 Ml"
+      },
+      {
+        "Prscrbr_NPI": "1255493342",
+        "Brnd_Name": "Insulin Syringe",
+        "rows": 4,
+        "generics": 4,
+        "first_generic": "Syrge-Ndl,ins 0.3 Ml Half Mark",
+        "last_generic": "Syringe-Needle,insulin,0.5 Ml"
+      }
+    ],
+    "clean_npi": {
+      "groups": 1104162,
+      "repeated_groups": 943421,
+      "rows_in_repeated_groups": 26634137,
+      "extra_rows": 25690716,
+      "largest_group": 645
+    }
+  }
+}
